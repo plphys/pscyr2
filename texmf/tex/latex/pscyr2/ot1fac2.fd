@@ -1,0 +1,22 @@
+%% This file is a part of Cyrillic PostScript package PSCyr v0.4d
+%% by Alexander Lebedev, 2000-2001
+%%
+
+\ProvidesFile{ot1fac2.fd}
+   [2001/12/09 Fontinst v1.914 font definitions for OT1/fac.]
+
+\DeclareFontFamily{OT1}{fac2}{}
+
+\DeclareFontShape{OT1}{fac2}{m}{n}{<-> fycr7t}{}
+\DeclareFontShape{OT1}{fac2}{m}{sl}{<-> fycro7t}{}
+\DeclareFontShape{OT1}{fac2}{m}{sc}{<-> fycrc7t}{}
+\DeclareFontShape{OT1}{fac2}{bx}{n}{<-> fycb7t}{}
+\DeclareFontShape{OT1}{fac2}{bx}{sl}{<-> fycbo7t}{}
+\DeclareFontShape{OT1}{fac2}{m}{it}{<-> fycri7t}{}
+
+\DeclareFontShape{OT1}{fac2}{b}{n}{<->ssub * fac2/bx/n}{}
+\DeclareFontShape{OT1}{fac2}{b}{sl}{<->ssub * fac2/bx/sl}{}
+\DeclareFontShape{OT1}{fac2}{bx}{it}{<->ssub * fac2/bx/sl}{}
+\DeclareFontShape{OT1}{fac2}{b}{it}{<->ssub * fac2/bx/it}{}
+
+\endinput

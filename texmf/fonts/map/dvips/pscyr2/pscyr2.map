@@ -1,0 +1,11 @@
+% pscyr2: Academy PSCyr с исправленными P, Р, p, р
+fycb6a   AcademyPSCyr2-Bold "T2AEncoding ReEncodeFont" <t2a.enc <acad2b.pfb
+fycb8r   AcademyPSCyr2-Bold "TeXBase1Encoding ReEncodeFont" <8r.enc <acad2b.pfb
+fycbo6a  AcademyPSCyr2-Bold ".167 SlantFont T2AEncoding ReEncodeFont" <t2a.enc <acad2b.pfb
+fycbo8r  AcademyPSCyr2-Bold ".167 SlantFont TeXBase1Encoding ReEncodeFont" <8r.enc <acad2b.pfb
+fycr6a   AcademyPSCyr2-Regular "T2AEncoding ReEncodeFont" <t2a.enc <acad2r.pfb
+fycr8r   AcademyPSCyr2-Regular "TeXBase1Encoding ReEncodeFont" <8r.enc <acad2r.pfb
+fycri6a  AcademyPSCyr2-Italic "T2AEncoding ReEncodeFont" <t2a.enc <acad2i.pfb
+fycri8r  AcademyPSCyr2-Italic "TeXBase1Encoding ReEncodeFont" <8r.enc <acad2i.pfb
+fycro6a  AcademyPSCyr2-Regular ".167 SlantFont T2AEncoding ReEncodeFont" <t2a.enc <acad2r.pfb
+fycro8r  AcademyPSCyr2-Regular ".167 SlantFont TeXBase1Encoding ReEncodeFont" <8r.enc <acad2r.pfb

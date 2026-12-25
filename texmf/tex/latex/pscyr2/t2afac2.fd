@@ -1,0 +1,23 @@
+%% This file is a part of Cyrillic PostScript package PSCyr v0.4d
+%% by Alexander Lebedev, 2000-2004
+%%
+
+\ProvidesFile{t2afac2.fd}
+   [2004/09/27 Fontinst v1.914 font definitions for T2A/fac.]
+
+\DeclareFontFamily{T2A}{fac2}{}
+
+\DeclareFontShape{T2A}{fac2}{m}{n}{<-> fycr6a}{}
+\DeclareFontShape{T2A}{fac2}{m}{sl}{<-> fycro6a}{}
+\DeclareFontShape{T2A}{fac2}{m}{sc}{<-> fycrc6a}{}
+\DeclareFontShape{T2A}{fac2}{bx}{n}{<-> fycb6a}{}
+\DeclareFontShape{T2A}{fac2}{bx}{sl}{<-> fycbo6a}{}
+\DeclareFontShape{T2A}{fac2}{bx}{sc}{<-> fycbc6a}{}
+\DeclareFontShape{T2A}{fac2}{m}{it}{<-> fycri6a}{}
+
+\DeclareFontShape{T2A}{fac2}{b}{n}{<->ssub * fac2/bx/n}{}
+\DeclareFontShape{T2A}{fac2}{b}{sl}{<->ssub * fac2/bx/sl}{}
+\DeclareFontShape{T2A}{fac2}{bx}{it}{<->ssub * fac2/bx/sl}{}
+\DeclareFontShape{T2A}{fac2}{b}{it}{<->ssub * fac2/bx/it}{}
+
+\endinput

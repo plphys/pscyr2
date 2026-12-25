@@ -1,0 +1,30 @@
+% Проверка установки pscyr2: pdflatex test.tex
+\documentclass[12pt,a4paper]{article}
+\usepackage[T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english,russian]{babel}
+\usepackage{amsmath}
+\usepackage[math]{pscyr2}
+\usepackage{bm} % после pscyr2: bm запоминает шрифты формул в момент загрузки
+\begin{document}
+\section*{Проверка pscyr2}
+
+Прямой: Распространение Р, р, P, p --- плазма, пучок, Poynting, plasma.
+
+\textit{Курсив: Распространение Р, р, P, p --- плазма, пучок, Poynting, plasma.}
+
+\textbf{Жирный: Распространение Р, р, P, p --- плазма, пучок, Poynting, plasma.}
+
+\textsc{Капитель: Распространение плазмы}, \textsl{наклонный: Распространение плазмы}.
+
+Формула (Antiqua): $\omega_p^2 = 4\pi n e^2/m$, \quad $P = 2\cdot10^{-13}\,\mathrm{W}$,
+$\displaystyle\sum_{k=1}^{N}\int_0^\infty f(p)\,dp$.
+
+{\boldmath Жирная формула: $\omega_p^2 = 4\pi n e^2/m$, \quad $P = 2\cdot10^{-13}\,\mathrm{W}$,
+$\displaystyle\sum_{k=1}^{N}\int_0^\infty f(p)\,dp$.}
+
+Через \verb|\bm|: $\bm{E} = -\nabla\varphi$, $\bm{2}\cdot\bm{10}^{\bm{-13}}$.
+
+Для сравнения исходная Academy из PSCyr (P, Р, p, р похожи на греческие $\mathrm{P}$, $\rho$):
+{\fontfamily{fac}\selectfont Распространение Р, р, P, p --- плазма, пучок, Poynting, plasma.}
+\end{document}

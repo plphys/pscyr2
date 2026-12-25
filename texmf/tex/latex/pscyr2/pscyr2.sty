@@ -1,0 +1,18 @@
+% pscyr2: PSCyr с Academy, у которой P, Р, p, р нарисованы обычными (https://github.com/plphys/pscyr2)
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{pscyr2}[2026/12/14 Academy with fixed P and p, bold math]
+\newif\ifpscyrII@math
+\DeclareOption{math}{\pscyrII@mathtrue\PassOptionsToPackage{math}{pscyr}}
+\DeclareOption*{\PassOptionsToPackage{\CurrentOption}{pscyr}}
+\ProcessOptions\relax
+\RequirePackage{pscyr}
+\renewcommand{\rmdefault}{fac2}
+\DeclareRobustCommand{\acfamily}{\fontfamily{fac2}\selectfont}
+\ifpscyrII@math
+  \SetSymbolFont{operators}{bold}{OT1}{faq}{bx}{n}
+  \SetMathAlphabet{\mathit}{bold}{OT1}{faq}{bx}{it}
+  \DeclareFontFamily{OMX}{pscyrIIex}{}
+  \DeclareFontShape{OMX}{pscyrIIex}{bx}{n}{<->cmexb10}{}
+  \SetSymbolFont{largesymbols}{bold}{OMX}{pscyrIIex}{bx}{n}
+\fi
+\endinput

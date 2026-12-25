@@ -1,0 +1,22 @@
+%% This file is a part of Cyrillic PostScript package PSCyr v0.4d
+%% by Alexander Lebedev, 2000-2004
+%%
+
+\ProvidesFile{t1fac2.fd}
+   [2004/03/22 Fontinst v1.914 font definitions for T1/fac.]
+
+\DeclareFontFamily{T1}{fac2}{}
+
+\DeclareFontShape{T1}{fac2}{m}{n}{<-> fycr8t}{}
+\DeclareFontShape{T1}{fac2}{m}{sl}{<-> fycro8t}{}
+\DeclareFontShape{T1}{fac2}{m}{sc}{<-> fycrc8t}{}
+\DeclareFontShape{T1}{fac2}{bx}{n}{<-> fycb8t}{}
+\DeclareFontShape{T1}{fac2}{bx}{sl}{<-> fycbo8t}{}
+\DeclareFontShape{T1}{fac2}{m}{it}{<-> fycri8t}{}
+
+\DeclareFontShape{T1}{fac2}{b}{n}{<->ssub * fac2/bx/n}{}
+\DeclareFontShape{T1}{fac2}{b}{sl}{<->ssub * fac2/bx/sl}{}
+\DeclareFontShape{T1}{fac2}{bx}{it}{<->ssub * fac2/bx/sl}{}
+\DeclareFontShape{T1}{fac2}{b}{it}{<->ssub * fac2/bx/it}{}
+
+\endinput
